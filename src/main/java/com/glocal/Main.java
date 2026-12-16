@@ -17,16 +17,16 @@ public class Main {
         String payloadFileName = "/src/main/resources/requestpayload.json";
 
         //Absolute path to PayGlocal public key this should have been downloaded from gcc
-        String publicKeyFilePath = "/src/main/resources/keys/832ea6bb-5623-4dc3-96b1-c4be61e97324_payglocal_mid.pem";
+        String publicKeyFilePath = "/path/to/<payglocal-public-key>.pem";
 
         //key id of public key
-        String publicKeyId = "832ea6bb-5623-4dc3-96b1-c4be61e97324";
+        String publicKeyId = "<KID-OF-PAYGLOCAL-PUBLIC-KEY>";
 
         //Absolute path to your private key this should have been downloaded from gcc
-        String privateKeyFilePath = "/Users/mohit/Downloads/api-client/src/main/resources/keys/a28b9bdc-2080-4141-9117-810a352d63d4_nihaluat12.pem";
+        String privateKeyFilePath = "/path/to/<your-private-key>.pem";
 
         //key id of private key
-        String privateKeyId = "a28b9bdc-2080-4141-9117-810a352d63d4";
+        String privateKeyId = "<KID-OF-YOUR-PRIVATE-KEY>";
 
         //merchant id assigned to you from payglocal
         String merchantId = "nihaluat12";
