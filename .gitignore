@@ -1,0 +1,6 @@
+# Key material: never commit real or test keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
