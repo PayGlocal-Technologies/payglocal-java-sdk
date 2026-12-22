@@ -1,6 +1,6 @@
 package com.glocal;
 
-import com.nimbusds.jose.shaded.json.parser.JSONParser;
+import com.fasterxml.jackson.databind.ObjectMapper;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
@@ -36,8 +36,8 @@ public class Main {
 
         try {
             String jsonPayload = new String(Files.readAllBytes(Paths.get(payloadFileName)));
-            JSONParser parser = new JSONParser(1);
-            String payload = parser.parse(jsonPayload).toString();
+            // compact (single line) json string of the payload
+            String payload = new ObjectMapper().readTree(jsonPayload).toString();
 
             String jweToken = JWE.encrypt(payload, PemFileReader.getPublicKey(publicKeyFilePath), publicKeyId, merchantId);
             logger.info("Successfully create JWE token");
